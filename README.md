@@ -9,7 +9,7 @@ Este projeto tem como objetivo apresentar minhas redes profissionais em um únic
 
 ##  Acesso
 
-Você pode acessar o projeto aqui:
+Você pode acessar o projeto aqui: https://lading-page-sigma-eight.vercel.app/
 
 
 
